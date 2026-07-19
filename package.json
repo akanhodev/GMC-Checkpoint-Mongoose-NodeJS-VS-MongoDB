@@ -1,0 +1,14 @@
+{
+  "name": "mongoose-checkpoint",
+  "version": "1.0.0",
+  "description": "Mongoose checkpoint - CRUD operations with MongoDB and Mongoose",
+  "main": "myApp.js",
+  "scripts": {
+    "test": "mocha --reporter spec --require @babel/register --exit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^5.9.2",
+    "mongoose": "^7.6.10"
+  }
+}
